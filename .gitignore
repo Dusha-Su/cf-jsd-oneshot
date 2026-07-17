@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+*.txt
+!requirements*.txt
+.DS_Store
+meta.json
+oneshot_body.txt
+my_fingerprint.json
+cache/
+!jsd_solver/data/jsd_cache.json

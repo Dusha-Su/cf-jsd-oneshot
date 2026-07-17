@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jsd-solver"
+version = "1.0.0"
+description = "Cloudflare JSD oneshot (magic-253) solver for Python — HTTP API for Go/Rust/etc"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "cf-jsd-oneshot contributors" }]
+keywords = ["cloudflare", "jsd", "oneshot", "cf_clearance"]
+dependencies = []
+
+[project.optional-dependencies]
+tls = ["tls-client"]
+curl = ["curl_cffi"]
+all = ["tls-client", "curl_cffi"]
+
+[project.scripts]
+jsd-solver = "jsd_solver.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/example/cf-jsd-oneshot"
+
+[tool.setuptools.packages.find]
+include = ["jsd_solver*"]
+
+[tool.setuptools.package-data]
+jsd_solver = ["data/*.json"]
